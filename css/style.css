@@ -21,18 +21,20 @@ body{
 
 a{
     text-decoration:none;
-    color:white;
     font-weight:500;
     transition:.3s;
 }
+nav a{
+    color:white;
+}
 
-a:hover{
+nav a:hover{
     color:#c8a96a;
 }
 
 button{
-    background:#2563eb;
-    color:white;
+    background:#1e293b;
+    color:#ffffff  !important; 
     border:none;
     padding:12px 25px;
     border-radius:8px;
@@ -81,22 +83,41 @@ ul{
 ===================================== */
 
 .hero{
+    
     text-align:center;
-    padding:80px 20px;
+    padding:15px 20px 60px;
+
 }
 
 .logo{
-    width:150px;
-    margin-bottom:20px;
+    width:110px;
+    margin-bottom:10px;
 }
 
 .hero h1{
-    font-size:3rem;
-    margin-bottom:15px;
+    font-size:2.8rem;
+    margin-bottom:10px;
 }
 
 .hero p{
     margin-bottom:25px;
+}
+
+.hero .btn-proyecto{
+    display:inline-block;
+    background:#2563eb;
+    color:#ffffff !important;
+    padding:12px 25px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.hero .btn-proyecto:hover{
+    background:#1d4ed8;
+    color:#ffffff !important;
+    transform:translateY(-3px);
 }
 
 /* =====================================
@@ -160,6 +181,71 @@ ul{
 }
 
 /* =====================================
+   PROYECTOS
+===================================== */
+
+.proyectos{
+    padding:80px 20px;
+    text-align:center;
+}
+
+.proyectos h2{
+    font-size:2.3rem;
+    margin-bottom:50px;
+    color:#1e293b;
+}
+
+.proyectos-grid{
+    display:flex;
+    justify-content:center;
+}
+
+.proyecto{
+    background:white;
+    width:380px;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.10);
+    transition:.3s;
+}
+
+.proyecto:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+}
+
+.proyecto img{
+    width:100%;
+    display:block;
+}
+
+.proyecto-info{
+    padding:25px;
+}
+
+.proyecto-info h3{
+    margin-bottom:15px;
+    color:#1e293b;
+}
+
+.proyecto-info p{
+    margin-bottom:25px;
+    color:#666;
+}
+
+.btn-proyecto{
+    display:block;
+    width:220px;
+    margin:0 auto 15px auto;
+}
+
+.btn-proyecto:hover{
+    background:#1d4ed8;
+    color:white;
+}
+
+
+/* =====================================
    FOOTER
 ===================================== */
 
@@ -212,5 +298,44 @@ footer{
         width:90%;
         max-width:320px;
     }
+}
 
+/* =====================================
+   TECNOLOGÍAS DEL PROYECTO
+===================================== */
+
+.tecnologias{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
+    margin:20px 0;
+}
+
+.tecnologias span{
+    background:#e2e8f0;
+    color:#1e293b;
+    padding:6px 14px;
+    border-radius:20px;
+    font-size:.85rem;
+    font-weight:600;
+}
+
+/* =====================================
+   ENLACE GITHUB
+===================================== */
+
+.github-link{
+    display:block;
+    margin-top:15px;
+    text-align:center;
+    color:#2563eb !important;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.github-link:hover{
+    color:#1d4ed8 !important;
+    text-decoration:underline;
 }
